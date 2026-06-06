@@ -496,4 +496,6 @@ with app.app_context():
         for split in app.config['split']:
             check_data_integrity(dataset_name, split, 0)
     print("done")
-
+    
+if __name__ == '__main__':
+    app.run(host='127.0.0.1', port=5000, debug=True)

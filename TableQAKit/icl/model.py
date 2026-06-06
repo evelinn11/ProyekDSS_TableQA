@@ -6,8 +6,9 @@ from abc import ABC, abstractmethod
 
 class GPT(ABC):
     def __init__(self, key: str):
-        self.key = key
+        self.key = "sk-local-dummy-key"
         openai.api_key = self.key
+        openai.api_base = "http://localhost:11434/v1"
         self.prompt = None
 
     def set_prompt(self, prompt: Union[str, Dict[str, str]]):
@@ -45,7 +46,7 @@ class turbo(GPT):
         while retries < max_retries:
             try:
                 response = openai.ChatCompletion.create(
-                    model='gpt-3.5-turbo',
+                    model='llama3',
                     messages=self.prompt,
                     temperature=temperature
                 )

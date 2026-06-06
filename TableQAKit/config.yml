@@ -1,19 +1,9 @@
 ---
 datasets:
-- FinQA
-- HiTab
-- HybridQA
-- MultimodalQA
-- TATQA
-- WikiSQL
 - WikiTableQuestions
-- MultiHiertt
-- SpreadSheetQA
 split:
-- train
-- dev
 - test
-default_dataset: FinQA
+default_dataset: WikiTableQuestions
 host_prefix: "."
 debug: false
 example_filename: example.xlsx

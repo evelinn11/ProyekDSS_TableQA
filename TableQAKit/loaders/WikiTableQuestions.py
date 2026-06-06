@@ -21,7 +21,7 @@ class WikiTableQuestion(HFTabularDataset):
             "test": "test.json"
         }
 
-        file_base_path = 'datasets/WikiTableQuestions'
+        file_base_path = 'icl/datasets/'
         logger.info(f"Loading WikiTableQuestions - {split}")
         question_file_path = os.path.join(file_base_path, question_file_map[split])
 
